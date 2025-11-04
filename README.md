@@ -9,7 +9,8 @@ Este repositório contém os arquivos e configurações do exercício 01 do Labo
 - Entender a estrutura de arquivos `.yml` usados nas Actions
 
 ## 🛠️ Estrutura do projeto
-.github/ └── workflows/ └── build.yml   #Arquivo de configuração do workflow
+.github/ └── workflows/ └── build01.yml   #Arquivo de configuração do workflow
+.github/ └── workflows/ └── build02.yml   #Arquivo de configuração do workflow
 
 ## 🚀 Como funciona o workflow
 
@@ -23,7 +24,7 @@ O arquivo `build.yml` define um fluxo de trabalho que é executado automaticamen
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/nome-do-repo.git
+   git clone https://github.com/Danielevs/WACAD015-Fundamentos-de-Integracao-Continua-e-Deploy---Lab02---Exercicio-2
 
 2. Faça alterações e envie para o GitHub
 
